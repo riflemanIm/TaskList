@@ -1,6 +1,24 @@
 # Welcome to your Expo app 👋
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A React Native (Expo) task management app demonstrating modern frontend architecture patterns.
+
+Tech stack:
+
+- React Native + Expo
+- TypeScript
+- React Query (server state management)
+- Axios (HTTP client)
+
+Key features:
+
+- REST API integration
+- Optimistic updates with cache manipulation
+- Feature-based folder structure
+- Derived UI state (filters, counters)
+- Clean separation of concerns (API / hooks / UI)
+
+Designed as a learning project to explore scalable patterns for mobile development.
 
 ## Get started
 
